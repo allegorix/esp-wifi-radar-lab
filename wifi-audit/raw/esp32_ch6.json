@@ -1,0 +1,40 @@
+{
+  "label": "ESP32",
+  "port": "/dev/ttyUSB1",
+  "channel": 6,
+  "seconds": 40.03,
+  "firmware": "ESP32-MON",
+  "decoded_frames": 412,
+  "target_bssid": "8c:a3:99:f1:01:a1",
+  "target_ssid": "Airtel_alan_8063",
+  "ap_rssi_dbm": {
+    "n": 409,
+    "min": -77,
+    "max": -65,
+    "avg": -67.7
+  },
+  "frame_types": {
+    "Beacon": 390,
+    "Data": 10,
+    "ProbeResp": 9,
+    "ProbeReq": 1
+  },
+  "ssids_in_bss": {
+    "Airtel_alan_8063": 400
+  },
+  "stations": {
+    "3c:33:32:cf:be:bc": {
+      "frames": 1,
+      "rssi": {
+        "n": 1,
+        "min": -47,
+        "max": -47,
+        "avg": -47.0
+      },
+      "types": {
+        "ProbeReq": 1
+      }
+    }
+  },
+  "pcap": "/home/control/Arduino/wifi-audit-airtel-alan-8063/raw/esp32_ch6.pcap"
+}

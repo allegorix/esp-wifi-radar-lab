@@ -1,0 +1,11 @@
+IN-USE  BSSID              SSID              MODE   CHAN  FREQ      RATE         BANDWIDTH  SIGNAL  BARS  SECURITY   WPA-FLAGS                           RSN-FLAGS                           DEVICE  ACTIVE 
+        1C:C3:AB:A2:28:79  ESP_A22879        Infra  1     2412 MHz  135 Mbit/s   40 MHz     100     ▂▄▆█  --         (none)                              (none)                              wlan0   no     
+        8C:A3:99:F1:01:A1  Airtel_alan_8063  Infra  6     2437 MHz  130 Mbit/s   20 MHz     84      ▂▄▆█  WPA1 WPA2  pair_tkip pair_ccmp group_tkip psk  pair_tkip pair_ccmp group_tkip psk  wlan0   no     
+*       8C:A3:99:F1:01:A2  Airtel_alan_8063  Infra  161   5805 MHz  1170 Mbit/s  80 MHz     70      ▂▄▆_  WPA1 WPA2  pair_tkip pair_ccmp group_tkip psk  pair_tkip pair_ccmp group_tkip psk  wlan0   yes    
+        8E:A3:99:F1:01:A2  --                Infra  161   5805 MHz  1170 Mbit/s  80 MHz     70      ▂▄▆_  WPA2       (none)                              pair_ccmp group_ccmp psk            wlan0   no     
+        08:A6:F7:30:43:49  W-47VC909         Infra  11    2462 MHz  135 Mbit/s   40 MHz     47      ▂▄__  WPA1 WPA2  pair_tkip pair_ccmp group_tkip psk  pair_tkip pair_ccmp group_tkip psk  wlan0   no     
+        90:67:17:E8:21:E1  Shiyas -2.4 G     Infra  6     2437 MHz  270 Mbit/s   40 MHz     29      ▂___  WPA2       (none)                              pair_ccmp group_ccmp psk            wlan0   no     
+
+IN-USE  BSSID              SSID              MODE   CHAN  FREQ      RATE        BANDWIDTH  SIGNAL  BARS  SECURITY   WPA-FLAGS                           RSN-FLAGS                           DEVICE  ACTIVE 
+        1C:C3:AB:A2:28:79  ESP_A22879        Infra  1     2412 MHz  135 Mbit/s  40 MHz     100     ▂▄▆█  --         (none)                              (none)                              wlan1   no     
+*       8C:A3:99:F1:01:A1  Airtel_alan_8063  Infra  6     2437 MHz  130 Mbit/s  20 MHz     72      ▂▄▆_  WPA1 WPA2  pair_tkip pair_ccmp group_tkip psk  pair_tkip pair_ccmp group_tkip psk  wlan1   yes    

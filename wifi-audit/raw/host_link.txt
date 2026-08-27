@@ -1,0 +1,125 @@
+===== DATE =====
+2026-08-27T11:53:57+05:30
+===== UNAME =====
+Linux control 7.0.12+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 7.0.12-2kali1 (2026-06-18) x86_64 GNU/Linux
+===== NM CONNECTIONS =====
+Airtel_alan_8063:3f75b3fe-be3e-4b15-ac07-738cf60324e1:802-11-wireless:wlan0:activated
+Airtel_alan_8063 1:12b9a1f4-d3b3-49e5-a8b9-a4646d425e8c:802-11-wireless:wlan1:activated
+lo:ca43c822-d101-44b5-9edd-452961ff0e38:loopback:lo:activated
+docker0:26328f76-40ea-427d-9b89-6d6700181411:bridge:docker0:activated
+===== WLAN0 LINK =====
+Connected to 8c:a3:99:f1:01:a2 (on wlan0)
+	SSID: Airtel_alan_8063
+	freq: 5805.0
+	RX: 47351833 bytes (115575 packets)
+	TX: 15950736 bytes (31824 packets)
+	signal: -64 dBm
+	rx bitrate: 526.6 MBit/s VHT-MCS 6 80MHz VHT-NSS 2
+	tx bitrate: 43.3 MBit/s VHT-MCS 4 short GI VHT-NSS 1
+	bss flags: short-slot-time
+	dtim period: 1
+	beacon int: 100
+===== WLAN1 LINK =====
+Connected to 8c:a3:99:f1:01:a1 (on wlan1)
+	SSID: Airtel_alan_8063
+	freq: 2437.0
+	RX: 9164459 bytes (59495 packets)
+	TX: 51278 bytes (330 packets)
+	signal: -52 dBm
+	rx bitrate: 1.0 MBit/s
+	tx bitrate: 65.0 MBit/s MCS 7
+	bss flags: short-slot-time
+	dtim period: 1
+	beacon int: 100
+===== WLAN0 INFO =====
+Interface wlan0
+	ifindex 2
+	wdev 0x1
+	addr d0:39:57:a9:6f:13
+	ssid Airtel_alan_8063
+	type managed
+	wiphy 0
+	channel 161 (5805 MHz), width: 80 MHz, center1: 5775 MHz
+	txpower 20.00 dBm
+	multicast TXQ:
+		qsz-byt	qsz-pkt	flows	drops	marks	overlmt	hashcol	tx-bytes	tx-packets
+		0	0	0	0	0	0	0	0		0
+===== WLAN1 INFO =====
+Interface wlan1
+	ifindex 5
+	wdev 0x100000001
+	addr 3c:33:32:cf:be:bc
+	ssid Airtel_alan_8063
+	type managed
+	wiphy 1
+	channel 6 (2437 MHz), width: 20 MHz, center1: 2437 MHz
+	txpower 20.00 dBm
+	multicast TXQ:
+		qsz-byt	qsz-pkt	flows	drops	marks	overlmt	hashcol	tx-bytes	tx-packets
+		0	0	0	0	0	0	0	0		0
+===== STATION DUMP WLAN0 =====
+Station 8c:a3:99:f1:01:a2 (on wlan0)
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	inactive time:	4 ms
+	rx bytes:	47352348
+	rx packets:	115578
+	tx bytes:	15950848
+	tx packets:	31825
+	tx retries:	0
+	tx failed:	2
+	beacon loss:	0
+	rx drop misc:	355
+	signal:  	-64 [-69, -64] dBm
+	signal avg:	-63 [-68, -63] dBm
+	tx bitrate:	43.3 MBit/s VHT-MCS 4 short GI VHT-NSS 1
+	tx duration:	0 us
+	rx bitrate:	526.6 MBit/s VHT-MCS 6 80MHz VHT-NSS 2
+	rx duration:	0 us
+	DTIM period:	1
+	beacon interval:100
+	short slot time:yes
+	connected time:	2962 seconds
+	associated at [boottime]:	186009.772s
+	associated at:	1787808876250 ms
+	current time:	1787811837648 ms
+
+===== STATION DUMP WLAN1 =====
+Station 8c:a3:99:f1:01:a1 (on wlan1)
+	authorized:	yes
+	authenticated:	yes
+	associated:	yes
+	preamble:	long
+	WMM/WME:	yes
+	MFP:		no
+	TDLS peer:	no
+	inactive time:	18508 ms
+	rx bytes:	9164459
+	rx packets:	59495
+	tx bytes:	51278
+	tx packets:	330
+	tx retries:	0
+	tx failed:	0
+	beacon loss:	0
+		beacon rx:	28460
+	rx drop misc:	0
+	signal:  	-52 dBm
+	signal avg:	-52 dBm
+	beacon signal avg:	-52 dBm
+	tx bitrate:	65.0 MBit/s MCS 7
+	tx duration:	0 us
+	rx bitrate:	1.0 MBit/s
+	rx duration:	0 us
+	DTIM period:	1
+	beacon interval:100
+	short slot time:yes
+	connected time:	2957 seconds
+	associated at [boottime]:	186014.051s
+	associated at:	1787808880529 ms
+	current time:	1787811837651 ms
+

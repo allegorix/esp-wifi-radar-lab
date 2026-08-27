@@ -1,0 +1,9 @@
+IP4.ADDRESS[1]:                         192.168.1.14/24
+IP4.GATEWAY:                            192.168.1.1
+IP4.DNS[1]:                             192.168.1.1
+IP6.ADDRESS[1]:                         2401:4900:8fdd:b988:13e:34ba:8527:a5de/64
+IP6.ADDRESS[2]:                         fe80::dbbf:6190:cb0c:e8dc/64
+IP6.GATEWAY:                            fe80::1
+GENERAL.HWADDR:                         D0:39:57:A9:6F:13
+GENERAL.STATE:                          100 (connected)
+GENERAL.CONNECTION:                     Airtel_alan_8063

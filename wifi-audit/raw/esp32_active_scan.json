@@ -1,0 +1,215 @@
+[
+  {
+    "type": "active_scan_start",
+    "radio": "ESP32",
+    "mode": "active_probe"
+  },
+  {
+    "round": "full_hidden",
+    "count": 2,
+    "aps": [
+      {
+        "ssid": "Airtel_alan_8063",
+        "bssid": "8c:a3:99:f1:01:a1",
+        "ch": 6,
+        "second": 0,
+        "rssi": -69,
+        "auth": "WPA-WPA2-PSK",
+        "auth_i": 4,
+        "pair": "TKIP_CCMP",
+        "group": "TKIP",
+        "bw": "20",
+        "phy": "bgn",
+        "wps": false,
+        "ftm_r": false,
+        "ftm_i": false,
+        "country": "IN",
+        "schan": 1,
+        "nchan": 13,
+        "txpwr": 16
+      },
+      {
+        "ssid": "W-47VC909",
+        "bssid": "08:a6:f7:30:43:49",
+        "ch": 11,
+        "second": 2,
+        "rssi": -89,
+        "auth": "WPA-WPA2-PSK",
+        "auth_i": 4,
+        "pair": "TKIP_CCMP",
+        "group": "TKIP",
+        "bw": "40",
+        "phy": "bgn",
+        "wps": false,
+        "ftm_r": false,
+        "ftm_i": false,
+        "country": "IN",
+        "schan": 1,
+        "nchan": 13,
+        "txpwr": 20
+      }
+    ]
+  },
+  {
+    "round": "directed_ssid",
+    "count": 1,
+    "aps": [
+      {
+        "ssid": "Airtel_alan_8063",
+        "bssid": "8c:a3:99:f1:01:a1",
+        "ch": 6,
+        "second": 0,
+        "rssi": -68,
+        "auth": "WPA-WPA2-PSK",
+        "auth_i": 4,
+        "pair": "TKIP_CCMP",
+        "group": "TKIP",
+        "bw": "20",
+        "phy": "bgn",
+        "wps": false,
+        "ftm_r": false,
+        "ftm_i": false,
+        "country": "IN",
+        "schan": 1,
+        "nchan": 13,
+        "txpwr": 16
+      }
+    ]
+  },
+  {
+    "round": "directed_bssid_ch6",
+    "count": 1,
+    "aps": [
+      {
+        "ssid": "Airtel_alan_8063",
+        "bssid": "8c:a3:99:f1:01:a1",
+        "ch": 6,
+        "second": 0,
+        "rssi": -67,
+        "auth": "WPA-WPA2-PSK",
+        "auth_i": 4,
+        "pair": "TKIP_CCMP",
+        "group": "TKIP",
+        "bw": "20",
+        "phy": "bgn",
+        "wps": false,
+        "ftm_r": false,
+        "ftm_i": false,
+        "country": "IN",
+        "schan": 1,
+        "nchan": 13,
+        "txpwr": 16
+      }
+    ]
+  },
+  {
+    "round": "ch1",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "round": "ch2",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "round": "ch3",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "round": "ch4",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "round": "ch5",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "round": "ch6",
+    "count": 1,
+    "aps": [
+      {
+        "ssid": "Airtel_alan_8063",
+        "bssid": "8c:a3:99:f1:01:a1",
+        "ch": 6,
+        "second": 0,
+        "rssi": -67,
+        "auth": "WPA-WPA2-PSK",
+        "auth_i": 4,
+        "pair": "TKIP_CCMP",
+        "group": "TKIP",
+        "bw": "20",
+        "phy": "bgn",
+        "wps": false,
+        "ftm_r": false,
+        "ftm_i": false,
+        "country": "IN",
+        "schan": 1,
+        "nchan": 13,
+        "txpwr": 16
+      }
+    ]
+  },
+  {
+    "round": "ch7",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "round": "ch8",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "round": "ch9",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "round": "ch10",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "round": "ch11",
+    "count": 1,
+    "aps": [
+      {
+        "ssid": "W-47VC909",
+        "bssid": "08:a6:f7:30:43:49",
+        "ch": 11,
+        "second": 2,
+        "rssi": -90,
+        "auth": "WPA-WPA2-PSK",
+        "auth_i": 4,
+        "pair": "TKIP_CCMP",
+        "group": "TKIP",
+        "bw": "40",
+        "phy": "bgn",
+        "wps": false,
+        "ftm_r": false,
+        "ftm_i": false,
+        "country": "IN",
+        "schan": 1,
+        "nchan": 13,
+        "txpwr": 20
+      }
+    ]
+  },
+  {
+    "round": "ch12",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "round": "ch13",
+    "count": 0,
+    "aps": []
+  },
+  {
+    "type": "active_scan_done"
+  }
+]

@@ -1,0 +1,9 @@
+AP[1]:ESP_A22879:4553505F413232383739:1C\:C3\:AB\:A2\:28\:79:Infra:1:2412 MHz:135 Mbit/s:40 MHz:100:▂▄▆█::(none):(none):wlan0:no: :/org/freedesktop/NetworkManager/AccessPoint/194
+AP[2]:Airtel_alan_8063:41697274656C5F616C616E5F38303633:8C\:A3\:99\:F1\:01\:A1:Infra:6:2437 MHz:130 Mbit/s:20 MHz:85:▂▄▆█:WPA1 WPA2:pair_tkip pair_ccmp group_tkip psk:pair_tkip pair_ccmp group_tkip psk:wlan0:no: :/org/freedesktop/NetworkManager/AccessPoint/191
+AP[3]:::8E\:A3\:99\:F1\:01\:A2:Infra:161:5805 MHz:1170 Mbit/s:80 MHz:69:▂▄▆_:WPA2:(none):pair_ccmp group_ccmp psk:wlan0:no: :/org/freedesktop/NetworkManager/AccessPoint/190
+AP[4]:Airtel_alan_8063:41697274656C5F616C616E5F38303633:8C\:A3\:99\:F1\:01\:A2:Infra:161:5805 MHz:1170 Mbit/s:80 MHz:55:▂▄__:WPA1 WPA2:pair_tkip pair_ccmp group_tkip psk:pair_tkip pair_ccmp group_tkip psk:wlan0:yes:*:/org/freedesktop/NetworkManager/AccessPoint/152
+AP[5]:W-47VC909:572D34375643393039:08\:A6\:F7\:30\:43\:49:Infra:11:2462 MHz:135 Mbit/s:40 MHz:45:▂▄__:WPA1 WPA2:pair_tkip pair_ccmp group_tkip psk:pair_tkip pair_ccmp group_tkip psk:wlan0:no: :/org/freedesktop/NetworkManager/AccessPoint/192
+AP[6]:Shiyas -2.4 G:536869796173202D322E342047:90\:67\:17\:E8\:21\:E1:Infra:6:2437 MHz:270 Mbit/s:40 MHz:30:▂___:WPA2:(none):pair_ccmp group_ccmp psk:wlan0:no: :/org/freedesktop/NetworkManager/AccessPoint/193
+
+AP[1]:ESP_A22879:4553505F413232383739:1C\:C3\:AB\:A2\:28\:79:Infra:1:2412 MHz:135 Mbit/s:40 MHz:100:▂▄▆█::(none):(none):wlan1:no: :/org/freedesktop/NetworkManager/AccessPoint/195
+AP[2]:Airtel_alan_8063:41697274656C5F616C616E5F38303633:8C\:A3\:99\:F1\:01\:A1:Infra:6:2437 MHz:130 Mbit/s:20 MHz:68:▂▄▆_:WPA1 WPA2:pair_tkip pair_ccmp group_tkip psk:pair_tkip pair_ccmp group_tkip psk:wlan1:yes:*:/org/freedesktop/NetworkManager/AccessPoint/157

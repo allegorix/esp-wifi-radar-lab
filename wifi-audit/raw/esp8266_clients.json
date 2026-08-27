@@ -1,0 +1,42 @@
+{
+  "label": "ESP8266",
+  "port": "/dev/ttyUSB0",
+  "channel": 6,
+  "seconds": 30.03,
+  "firmware": "ESP8266-MON",
+  "decoded_frames": 7215,
+  "target_bssid": "8c:a3:99:f1:01:a1",
+  "target_ssid": "Airtel_alan_8063",
+  "ap_rssi_dbm": {
+    "n": 724,
+    "min": -79,
+    "max": -38,
+    "avg": -50.6
+  },
+  "frame_types": {
+    "Data": 430,
+    "Beacon": 285,
+    "ProbeResp": 9,
+    "QoS Data": 4,
+    "ProbeReq": 1
+  },
+  "ssids_in_bss": {
+    "Airtel_alan_8063": 295
+  },
+  "stations": {
+    "3c:33:32:cf:be:bc": {
+      "frames": 5,
+      "rssi": {
+        "n": 5,
+        "min": -60,
+        "max": -56,
+        "avg": -58.2
+      },
+      "types": {
+        "QoS Data": 4,
+        "ProbeReq": 1
+      }
+    }
+  },
+  "pcap": "/home/control/Arduino/wifi-audit-airtel-alan-8063/raw/esp8266_clients.pcap"
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+captures/
+*.pcap
+*.pcapng
+handshake_analysis.txt
+handshake_verbose.txt
+.DS_Store
+*.swp

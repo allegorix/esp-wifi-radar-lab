@@ -1,0 +1,14 @@
+captures/
+*.pcap
+*.pcapng
+__pycache__/
+*.py[cod]
+*.elf
+*.bin
+*.hex
+build/
+.pio/
+.vscode/
+.idea/
+.DS_Store
+*.swp

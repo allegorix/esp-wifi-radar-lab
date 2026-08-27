@@ -1,0 +1,23 @@
+802-11-wireless.ssid:                   Airtel_alan_8063
+802-11-wireless.mode:                   infrastructure
+802-11-wireless.band:                   --
+802-11-wireless.channel:                0
+802-11-wireless.bssid:                  --
+802-11-wireless.hidden:                 no
+802-11-wireless.mac-address:            --
+802-11-wireless.cloned-mac-address:     --
+802-11-wireless.mac-address-randomization:default
+802-11-wireless.powersave:              0 (default)
+802-11-wireless-security.key-mgmt:      wpa-psk
+802-11-wireless-security.proto:         --
+802-11-wireless-security.pairwise:      --
+802-11-wireless-security.group:         --
+802-11-wireless-security.pmf:           0 (default)
+802-11-wireless-security.wps-method:    0x0 (default)
+802-11-wireless-security.auth-alg:      open
+ipv4.method:                            auto
+ipv4.addresses:                         --
+ipv4.gateway:                           --
+ipv4.dns:                               --
+ipv6.method:                            auto
+ipv6.addresses:                         --

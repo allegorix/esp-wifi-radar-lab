@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dual-radio 3D Wi-Fi radar</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/static/vendor/three.module.js",
+      "three/addons/": "/static/vendor/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <div class="hud" id="top">
+    <div>
+      <h1>Wi-Fi radar <span>ESP8266 + ESP32</span></h1>
+      <div class="sub">Live 2.4 GHz promiscuous · waves = packets · height = channel · range = RSSI</div>
+    </div>
+    <div class="chips">
+      <div class="chip" id="s8266">ESP8266 · connecting</div>
+      <div class="chip esp32" id="s32">ESP32 · connecting</div>
+      <div class="chip" id="spps">0 pkt/s</div>
+      <div class="chip" id="snodes">0 emitters</div>
+    </div>
+  </div>
+  <aside class="hud" id="side">
+    <h2>Emitters</h2>
+    <div id="list"></div>
+  </aside>
+  <div class="hud" id="bottom">
+    <button data-cmd="HOP">Hop 1–13</button>
+    <button data-cmd="CH 6">Lock ch 6</button>
+    <button data-cmd="CH 1">ch 1</button>
+    <button data-cmd="CH 11">ch 11</button>
+    <select id="which">
+      <option value="both">both radios</option>
+      <option value="esp8266">ESP8266 only</option>
+      <option value="esp32">ESP32 only</option>
+    </select>
+    <span class="legend">
+      <span class="dot" style="background:#3dffc3"></span>ESP8266
+      <span class="dot" style="background:#ffb14a"></span>ESP32
+      <span class="dot" style="background:#ffe566"></span>Airtel_alan_8063
+      · drag to orbit · scroll zoom
+    </span>
+  </div>
+  <script type="module" src="/static/app.js?v=2"></script>
+</body>
+</html>
